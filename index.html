@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Transformation Workshop - AI 转型工作坊</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">🤖 AI Transformation Workshop</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#agenda">议程</a></li>
+                    <li><a href="#topics">主题</a></li>
+                    <li><a href="#register">报名</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">探索 AI 驱动的企业转型之路</h2>
+                    <p class="hero-subtitle">加入我们的工作坊，学习如何利用人工智能技术推动组织创新与增长</p>
+                    <button class="cta-button" onclick="scrollToSection('register')">立即报名</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <h3 id="participants-count">0</h3>
+                        <p>参与者</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>8小时</h3>
+                        <p>深度学习</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>5+</h3>
+                        <p>实战案例</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agenda Section -->
+        <section id="agenda" class="agenda">
+            <div class="container">
+                <h2 class="section-title">工作坊议程</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-time">09:00 - 10:30</div>
+                        <div class="timeline-content">
+                            <h3>AI 基础与趋势</h3>
+                            <p>了解人工智能的核心概念、最新发展趋势及行业应用</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">10:45 - 12:00</div>
+                        <div class="timeline-content">
+                            <h3>AI 战略规划</h3>
+                            <p>制定企业 AI 转型路线图，识别关键机会点</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">13:30 - 15:00</div>
+                        <div class="timeline-content">
+                            <h3>实战案例分析</h3>
+                            <p>深入剖析成功的 AI 转型案例，学习最佳实践</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-time">15:15 - 17:00</div>
+                        <div class="timeline-content">
+                            <h3>动手实践与讨论</h3>
+                            <p>小组协作，设计你的 AI 转型方案</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Topics Section -->
+        <section id="topics" class="topics">
+            <div class="container">
+                <h2 class="section-title">核心主题</h2>
+                <div class="topics-grid">
+                    <div class="topic-card" data-topic="ml">
+                        <div class="topic-icon">🧠</div>
+                        <h3>机器学习应用</h3>
+                        <p>探索机器学习在业务场景中的实际应用</p>
+                        <button class="learn-more" onclick="showTopicDetails('ml')">了解更多</button>
+                    </div>
+                    <div class="topic-card" data-topic="nlp">
+                        <div class="topic-icon">💬</div>
+                        <h3>自然语言处理</h3>
+                        <p>利用 NLP 技术提升客户体验和运营效率</p>
+                        <button class="learn-more" onclick="showTopicDetails('nlp')">了解更多</button>
+                    </div>
+                    <div class="topic-card" data-topic="cv">
+                        <div class="topic-icon">👁️</div>
+                        <h3>计算机视觉</h3>
+                        <p>图像识别与视频分析的商业价值</p>
+                        <button class="learn-more" onclick="showTopicDetails('cv')">了解更多</button>
+                    </div>
+                    <div class="topic-card" data-topic="automation">
+                        <div class="topic-icon">⚙️</div>
+                        <h3>智能自动化</h3>
+                        <p>通过 AI 驱动的自动化提升生产力</p>
+                        <button class="learn-more" onclick="showTopicDetails('automation')">了解更多</button>
+                    </div>
+                    <div class="topic-card" data-topic="ethics">
+                        <div class="topic-icon">⚖️</div>
+                        <h3>AI 伦理与治理</h3>
+                        <p>负责任地部署和管理 AI 系统</p>
+                        <button class="learn-more" onclick="showTopicDetails('ethics')">了解更多</button>
+                    </div>
+                    <div class="topic-card" data-topic="roi">
+                        <div class="topic-icon">📈</div>
+                        <h3>ROI 与价值评估</h3>
+                        <p>衡量和最大化 AI 投资回报</p>
+                        <button class="learn-more" onclick="showTopicDetails('roi')">了解更多</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Section -->
+        <section id="register" class="register">
+            <div class="container">
+                <h2 class="section-title">立即报名</h2>
+                <form id="registration-form" class="registration-form">
+                    <div class="form-group">
+                        <label for="name">姓名 *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱 *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">公司</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    <div class="form-group">
+                        <label for="role">职位</label>
+                        <input type="text" id="role" name="role">
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">AI 经验水平</label>
+                        <select id="experience" name="experience">
+                            <option value="beginner">初学者</option>
+                            <option value="intermediate">中级</option>
+                            <option value="advanced">高级</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="interests">感兴趣的主题</label>
+                        <textarea id="interests" name="interests" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">提交报名</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Topic Details -->
+    <div id="topic-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="success-message" class="success-message">
+        <p>✅ 报名成功！我们会尽快与您联系。</p>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AI Transformation Workshop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
